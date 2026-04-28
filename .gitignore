@@ -3,7 +3,6 @@
 ##############################################################################
 /vendor/
 /node_modules/
-/public/build/
 /public/hot/
 /public/storage/
 
@@ -12,13 +11,9 @@
 .env.*
 !.env.example
 
-# Storage
+# Storage — directories are tracked (each has its own .gitignore for contents)
 /storage/*.key
-/storage/logs/
 /storage/pail/
-/storage/framework/cache/
-/storage/framework/sessions/
-/storage/framework/views/
 
 # Auth
 /auth.json
