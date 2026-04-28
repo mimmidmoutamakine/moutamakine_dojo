@@ -1,0 +1,65 @@
+##############################################################################
+# Laravel / PHP
+##############################################################################
+/vendor/
+/node_modules/
+/public/build/
+/public/hot/
+/public/storage/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Storage
+/storage/*.key
+/storage/logs/
+/storage/pail/
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/views/
+
+# Auth
+/auth.json
+
+# Data files with real personal information
+/database/seeders/seed_data.json
+
+##############################################################################
+# Testing & tooling
+##############################################################################
+.phpunit.result.cache
+/.phpunit.cache
+/coverage/
+.php-cs-fixer.cache
+_ide_helper.php
+_ide_helper_models.php
+.phpactor.json
+
+##############################################################################
+# IDE / editors
+##############################################################################
+/.idea/
+/.vscode/
+/.fleet/
+/.nova/
+/.zed/
+*.sublime-workspace
+*.sublime-project
+
+##############################################################################
+# OS
+##############################################################################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+##############################################################################
+# Misc Laravel
+##############################################################################
+Homestead.json
+Homestead.yaml
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

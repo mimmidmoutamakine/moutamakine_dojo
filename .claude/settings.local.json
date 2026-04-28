@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(python3 extract.py)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(php artisan *)",
+      "Bash(tail -20 \"C:\\\\Users\\\\msi\\\\.claude\\\\projects\\\\C--Users-msi-Desktop-current3-29-moutamakine-dojo-moutamakine\\\\c65bcaad-19e4-4588-964d-227db8fb3a82\\\\tool-results\\\\bm4hpf02o.txt\")",
+      "Bash(xargs cat *)",
+      "Bash(php artisan tinker '--execute= *)"
+    ]
+  }
+}
