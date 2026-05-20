@@ -181,7 +181,7 @@ class GroupController extends Controller
         $attendanceRate = null;
         if ($recentSessionIds->count() > 0 && $studentCount > 0) {
             $totalSlots   = $recentSessionIds->count() * $studentCount;
-            $presentCount = \App\Models\StudentAttendance::whereIn('session_id', $recentSessionIds)
+            $presentCount = \App\Models\StudentAttendance::whereIn('group_session_id', $recentSessionIds)
                 ->where('status', 'present')->count();
             $attendanceRate = $totalSlots > 0 ? round($presentCount / $totalSlots * 100) : null;
         }
